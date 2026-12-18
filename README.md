@@ -44,6 +44,6 @@ Discord: https://discord.gg/AuMfBzj4Es
 
 Created by @0riginal0range. Thanks to everyone in the scene whose work makes projects like this possible.
 
-##Notes
+## Notes
 
 The Screenshot looks low quality but it is not its just a glitch
