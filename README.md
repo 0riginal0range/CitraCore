@@ -3,6 +3,16 @@
 <p align="center">
   <img src="docs/screenshots/icon0.png" alt="CitraCore Icon" width="256" />
 </p>
+
+<p align="center">
+  <img src="https://shields.io" alt="Version" />
+  <img src="https://shields.io" alt="Platform" />
+  <a href="https://discord.gg">
+    <img src="https://shields.io" alt="Discord" />
+  </a>
+  <img src="https://shields.io" alt="License" />
+</p>
+
 A console-style library and launcher for homebrew-enabled PS5 systems, designed to be used entirely with the DualSense controller.
 
 > **Status:** Beta (v0.5.8). No public download yet.
