@@ -5,8 +5,6 @@
 </p>
 
 <p align="center">
-  <img src="https://shields.io" alt="Version" />
-  <img src="https://shields.io" alt="Platform" />
   <a href="https://discord.gg">
     <img src="https://shields.io" alt="Discord" />
   </a>
