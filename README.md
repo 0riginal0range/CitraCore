@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/AuMfBzj4Es">
+  <a href="https://discord.gg">
     <img src="https://shields.io" alt="Discord" />
   </a>
   <img src="https://shields.io" alt="License" />
