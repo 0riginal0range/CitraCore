@@ -1,7 +1,8 @@
+<div align="center">
+
 # CitraCore
 
-![CitraCore](docs/screenshots/icon0.png)
-
+<img src="docs/icon0.png" alt="CitraCore Icon" width="128" />
 A console-style library and launcher for homebrew-enabled PS5 systems, designed to be used entirely with the DualSense controller.
 
 > **Status:** Beta (v0.5.8). No public download yet.
