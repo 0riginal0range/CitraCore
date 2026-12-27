@@ -9,7 +9,7 @@
     <img src="https://shields.io" alt="Discord" />
 </p>
 
-|CitraCore PS5 Homebrew Launcher by The Orange (0riginal0range)|
+| CitraCore PS5 Homebrew Launcher by The Orange (0riginal0range) |
 
 
 
