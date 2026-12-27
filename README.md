@@ -9,6 +9,8 @@
     <img src="https://shields.io" alt="Discord" />
 </p>
 
+CitraCore PS5 Homebrew Launcher by The Orange (0riginal0range)
+
 A console-style library and launcher for homebrew-enabled PS5 systems, designed to be used entirely with the DualSense controller.
 
 > **Status:** Beta (v0.5.8). No public download yet.
